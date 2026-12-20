@@ -1,0 +1,21 @@
+{
+  "name": "tinoto",
+  "displayName": "Tinoto",
+  "version": "1.0.0",
+  "description": "Plan trips in Claude from your Tinoto travel profile, trip templates and saved places, then save the itinerary to Tinoto and keep refining it.",
+  "author": {
+    "name": "Tinoto",
+    "url": "https://tinoto.life"
+  },
+  "homepage": "https://tinoto.life",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "itinerary",
+    "trip planning",
+    "tinoto"
+  ],
+  "privacyPolicyUrl": "https://tinoto.life/privacy",
+  "termsOfServiceUrl": "https://tinoto.life/terms",
+  "icon": ".claude-plugin/icon.png"
+}

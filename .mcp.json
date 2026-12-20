@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tinoto": { "type": "http", "url": "https://mcp.tinoto.life" }
+  }
+}

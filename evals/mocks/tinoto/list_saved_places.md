@@ -1,0 +1,1 @@
+{"places":[{"name":"Time Out Market Lisboa","list":"Lisbon eats","city":"Lisbon","category":"restaurants","lat":38.7069,"lng":-9.1459},{"name":"LX Factory","list":"Lisbon eats","city":"Lisbon","category":"attractions","lat":38.7037,"lng":-9.1786}],"saved_posts":[{"title":"Best pastel de nata in Belém","source":"instagram","places":["Pastéis de Belém"]}]}

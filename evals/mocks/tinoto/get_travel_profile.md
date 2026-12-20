@@ -1,0 +1,1 @@
+{"trip_pace":"relaxed","travel_styles":["food","culture"],"diet":{"type":"vegetarian"},"tries_local_food":true,"home_base":{"city":"Melbourne","country":"Australia"},"citizenship_countries":["India"],"travel_party":{"not_shared":"The traveller has not shared their travel party, allergies or religious dietary needs. Ask if it matters."}}
