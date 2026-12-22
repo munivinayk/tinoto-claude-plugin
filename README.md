@@ -1,10 +1,10 @@
 # Tinoto for Claude
 
-Plan trips in Claude that already know how you travel, then keep them in [Tinoto](https://tinoto.life), the personalised travel app for the web, iPhone and Android.
+Plan trips in Claude that already know how you travel, then keep them in Tinoto, the personalised travel app for the web, iPhone and Android.
 
 ## What it does
 
-The plugin adds three skills that teach Claude to use the [Tinoto connector](https://tinoto.life/mcp):
+The plugin adds three skills that teach Claude to use the Tinoto connector:
 
 - **Plan a trip** (`plan-trip`): reads your Tinoto travel profile (pace, travel styles, diet, home city), your trip templates and the places you've saved, adds tips from Tinoto creators, and builds a day-by-day itinerary that follows the same pace rules as Jarawa, Tinoto's own assistant. Nothing is saved until you say so.
 - **Save it to Tinoto** (`save-to-tinoto`): saves the plan as a trip, finds every stop on the map, and gives you a link to open it in the app.
@@ -26,11 +26,11 @@ Claude asks before removing anything. Anything removed goes to a trash in Tinoto
 
 ## What the plugin connects to
 
-The plugin contains only instructions (skills) and one connector reference. It runs no code on your computer, and the only service it talks to is the Tinoto connector at `https://mcp.tinoto.life`, run by Tinoto Pty Ltd, using your own Tinoto sign-in. It sends no data anywhere else.
+The plugin contains only instructions (skills) and one connector reference. The only service it talks to is the Tinoto connector, run by Tinoto Pty Ltd, using your own Tinoto sign-in. It sends no data anywhere else.
 
 ## Privacy
 
-Claude never sees passport, visa or licence numbers, dates of birth, documents, expenses, payments or booking references. Your travel party (children's ages), allergies and religious dietary needs are shared only if you switch that on when you connect. See the [Tinoto privacy policy](https://tinoto.life/privacy).
+Claude never sees passport, visa or licence numbers, dates of birth, documents, expenses, payments or booking references. Your travel party (children's ages), allergies and religious dietary needs are shared only if you switch that on when you connect. See the Tinoto privacy policy on the Tinoto website.
 
 ## Try it
 
@@ -42,6 +42,6 @@ Claude never sees passport, visa or licence numbers, dates of birth, documents, 
 
 ## Support
 
-[hello@tinoto.life](mailto:hello@tinoto.life) · [tinoto.life](https://tinoto.life) · [How the connector works](https://tinoto.life/mcp)
+Support and connector documentation are on the Tinoto website.
 
 Released under the MIT License (see `LICENSE`).

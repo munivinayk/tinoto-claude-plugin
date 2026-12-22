@@ -1,7 +1,7 @@
 {
   "name": "tinoto",
   "displayName": "Tinoto",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plan trips in Claude from your Tinoto travel profile, trip templates and saved places, then save the itinerary to Tinoto and keep refining it.",
   "author": {
     "name": "Tinoto",

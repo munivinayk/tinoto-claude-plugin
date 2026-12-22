@@ -1,1 +1,0 @@
-{"templates":[{"id":"tpl-1","name":"Foodie weekend","budget_range":"mid","stays":["boutique hotel"],"activities":["food markets","cooking class"],"dining":["local favourites","vegetarian friendly"],"travel_style":"slow"}]}
