@@ -597,6 +597,79 @@
       }
     },
     {
+      "name": "add_flight",
+      "title": "Add a flight to a trip",
+      "description": "Adds a booked flight to one of the traveller's own Tinoto trips, for example from a ticket or booking confirmation they shared with you. Send only the flight facts: never booking references, ticket numbers, seat numbers or passenger names. One call per flight (a return or a connection is several calls). The same flight on the same date is not added twice. Undo moves it to the trash.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "trip_id": {
+            "type": "string"
+          },
+          "flight_number": {
+            "type": "string",
+            "description": "Airline code and number, for example JQ86."
+          },
+          "from_airport": {
+            "type": "string",
+            "description": "3-letter IATA code of the departure airport, for example DPS."
+          },
+          "to_airport": {
+            "type": "string",
+            "description": "3-letter IATA code of the arrival airport, for example SIN."
+          },
+          "depart_date": {
+            "type": "string",
+            "description": "YYYY-MM-DD, local to the departure airport."
+          },
+          "depart_time": {
+            "type": "string",
+            "description": "24-hour HH:MM, local to the departure airport."
+          },
+          "arrive_date": {
+            "type": "string",
+            "description": "YYYY-MM-DD, local to the arrival airport, when not the departure date."
+          },
+          "arrive_time": {
+            "type": "string",
+            "description": "24-hour HH:MM, local to the arrival airport."
+          },
+          "airline": {
+            "type": "string",
+            "description": "Airline name, for example Jetstar."
+          },
+          "from_city": {
+            "type": "string"
+          },
+          "to_city": {
+            "type": "string"
+          },
+          "terminal": {
+            "type": "string",
+            "description": "Departure terminal, when shown."
+          },
+          "idempotency_key": {
+            "type": "string",
+            "description": "Optional. A fresh UUID for this change. If the call times out, retry with the same key and the same arguments: Tinoto returns the first result (replayed: true) instead of changing anything twice. Kept 24 hours."
+          }
+        },
+        "required": [
+          "trip_id",
+          "flight_number",
+          "from_airport",
+          "to_airport",
+          "depart_date"
+        ]
+      },
+      "annotations": {
+        "title": "Add a flight to a trip",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_trip_dates",
       "title": "Change trip dates",
       "description": "Moves a Tinoto trip to new dates (the days move with it). Undo is available for 10 minutes.",
